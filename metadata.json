@@ -1,0 +1,6 @@
+{
+  "name": "आरोग्यसाथी | AarogyaSathi — Rural Health Portal",
+  "description": "Multilingual rural health awareness, disease search, government health schemes, nearby healthcare facilities, AI health assistant, and community health portal in Marathi, Hindi, and English.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
